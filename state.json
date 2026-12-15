@@ -11,7 +11,7 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Драгоманова, 42": {
       "outage": false,
@@ -24,7 +24,7 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Драгоманова, 42А": {
       "outage": false,
@@ -37,20 +37,20 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Урлівська, 36": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "00:06 15.12.2026",
-      "end_date": "03:30 15.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV46.1"
+        "GPV1.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Петра Григоренка, 21": {
       "outage": false,
@@ -60,23 +60,23 @@
       "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV48.1"
+        "GPV1.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Петра Григоренка, 22/20": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "00:06 15.12.2026",
-      "end_date": "03:30 15.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV46.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     },
     "Анни Ахматової, 14Б": {
       "outage": false,
@@ -89,7 +89,7 @@
         "GPV1.1"
       ],
       "next_outage": null,
-      "graph_updated": "14.12.2026 21:14"
+      "graph_updated": "15.12.2026 07:14"
     }
   }
 }
