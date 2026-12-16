@@ -4,92 +4,92 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:09 16.12.2026",
-      "end_date": "14:00 16.12.2026",
+      "start_date": "17:31 16.12.2026",
+      "end_date": "23:00 16.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
+      "graph_updated": "16.12.2026 20:07"
     },
     "Драгоманова, 42": {
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:11 16.12.2026",
-      "end_date": "14:00 16.12.2026",
+      "start_date": "17:32 16.12.2026",
+      "end_date": "23:00 16.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
+      "graph_updated": "16.12.2026 20:07"
     },
     "Драгоманова, 42А": {
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:11 16.12.2026",
-      "end_date": "14:00 16.12.2026",
+      "start_date": "17:32 16.12.2026",
+      "end_date": "23:00 16.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
+      "graph_updated": "16.12.2026 20:07"
     },
     "Урлівська, 36": {
       "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "07:05 16.12.2026",
-      "end_date": "11:03 16.12.2026",
-      "has_schedule": true,
-      "groups": [
-        "GPV1.1"
-      ],
-      "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
-    },
-    "Петра Григоренка, 21": {
-      "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:09 16.12.2026",
-      "end_date": "14:00 16.12.2026",
-      "has_schedule": true,
-      "groups": [
-        "GPV48.1"
-      ],
-      "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
-    },
-    "Петра Григоренка, 22/20": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "07:05 16.12.2026",
-      "end_date": "11:03 16.12.2026",
+      "start_date": "16:10 16.12.2026",
+      "end_date": "22:00 16.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV46.1"
       ],
       "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
+      "graph_updated": "16.12.2026 20:07"
+    },
+    "Петра Григоренка, 21": {
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "17:31 16.12.2026",
+      "end_date": "23:00 16.12.2026",
+      "has_schedule": true,
+      "groups": [
+        "GPV48.1"
+      ],
+      "next_outage": null,
+      "graph_updated": "16.12.2026 20:07"
+    },
+    "Петра Григоренка, 22/20": {
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "16:10 16.12.2026",
+      "end_date": "22:00 16.12.2026",
+      "has_schedule": true,
+      "groups": [
+        "GPV46.1"
+      ],
+      "next_outage": null,
+      "graph_updated": "16.12.2026 20:07"
     },
     "Анни Ахматової, 14Б": {
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "07:32 16.12.2026",
-      "end_date": "13:30 16.12.2026",
+      "start_date": "17:30 16.12.2026",
+      "end_date": "22:30 16.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV47.1"
       ],
       "next_outage": null,
-      "graph_updated": "15.12.2026 21:37"
+      "graph_updated": "16.12.2026 20:07"
     }
   }
 }
