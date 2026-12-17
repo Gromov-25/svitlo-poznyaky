@@ -4,8 +4,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "07:09 17.12.2026",
-      "end_date": "11:00 17.12.2026",
+      "start_date": "15:33 17.12.2026",
+      "end_date": "21:00 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -17,8 +17,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "07:10 17.12.2026",
-      "end_date": "11:00 17.12.2026",
+      "start_date": "15:35 17.12.2026",
+      "end_date": "21:00 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -30,8 +30,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "07:10 17.12.2026",
-      "end_date": "11:00 17.12.2026",
+      "start_date": "15:35 17.12.2026",
+      "end_date": "21:00 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -40,14 +40,13 @@
       "graph_updated": "16.12.2026 20:07"
     },
     "Урлівська, 36": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "13:36 17.12.2026",
+      "end_date": "20:00 17.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
@@ -57,8 +56,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "07:09 17.12.2026",
-      "end_date": "11:00 17.12.2026",
+      "start_date": "15:33 17.12.2026",
+      "end_date": "21:00 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -70,8 +69,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "06:13 17.12.2026",
-      "end_date": "09:00 17.12.2026",
+      "start_date": "13:36 17.12.2026",
+      "end_date": "20:00 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV46.1"
@@ -83,8 +82,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "06:21 17.12.2026",
-      "end_date": "10:30 17.12.2026",
+      "start_date": "14:03 17.12.2026",
+      "end_date": "20:30 17.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV47.1"
