@@ -1,11 +1,11 @@
 {
   "addresses": {
     "Драгоманова, 25": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "12:32 18.12.2026",
+      "end_date": "18:00 18.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -14,11 +14,11 @@
       "graph_updated": "17.12.2026 22:03"
     },
     "Драгоманова, 42": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "12:33 18.12.2026",
+      "end_date": "18:00 18.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -27,11 +27,11 @@
       "graph_updated": "17.12.2026 22:03"
     },
     "Драгоманова, 42А": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "12:33 18.12.2026",
+      "end_date": "18:00 18.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -47,18 +47,17 @@
       "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
       "graph_updated": "17.12.2026 22:03"
     },
     "Петра Григоренка, 21": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "12:32 18.12.2026",
+      "end_date": "18:00 18.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -74,22 +73,20 @@
       "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV46.1",
-        "GPV1.1"
+        "GPV46.1"
       ],
       "next_outage": null,
       "graph_updated": "17.12.2026 22:03"
     },
     "Анни Ахматової, 14Б": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "12:05 18.12.2026",
+      "end_date": "17:30 18.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV47.1",
-        "GPV1.1"
+        "GPV47.1"
       ],
       "next_outage": null,
       "graph_updated": "17.12.2026 22:03"
