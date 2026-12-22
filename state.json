@@ -1,11 +1,11 @@
 {
   "addresses": {
     "Драгоманова, 25": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "13:41 22.12.2026",
+      "end_date": "17:00 22.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -14,71 +14,66 @@
       "graph_updated": "21.12.2026 20:35"
     },
     "Драгоманова, 42": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "13:42 22.12.2026",
+      "end_date": "17:00 22.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV48.1"
       ],
       "next_outage": null,
       "graph_updated": "21.12.2026 20:35"
     },
     "Драгоманова, 42А": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "13:42 22.12.2026",
+      "end_date": "17:00 22.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV48.1",
-        "GPV1.1"
+        "GPV48.1"
       ],
       "next_outage": null,
       "graph_updated": "21.12.2026 20:35"
     },
     "Урлівська, 36": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "11:42 22.12.2026",
+      "end_date": "15:30 22.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
       "graph_updated": "21.12.2026 20:35"
     },
     "Петра Григоренка, 21": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "13:41 22.12.2026",
+      "end_date": "17:00 22.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV48.1"
       ],
       "next_outage": null,
       "graph_updated": "21.12.2026 20:35"
     },
     "Петра Григоренка, 22/20": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "11:42 22.12.2026",
+      "end_date": "15:30 22.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV46.1",
-        "GPV1.1"
+        "GPV46.1"
       ],
       "next_outage": null,
       "graph_updated": "21.12.2026 20:35"
