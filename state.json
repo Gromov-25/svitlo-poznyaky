@@ -1,11 +1,11 @@
 {
   "addresses": {
     "Драгоманова, 25": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "23:09 22.12.2026",
-      "end_date": "02:00 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -14,11 +14,11 @@
       "graph_updated": "23.12.2026 01:15"
     },
     "Драгоманова, 42": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "00:08 23.12.2026",
-      "end_date": "03:38 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -27,11 +27,11 @@
       "graph_updated": "23.12.2026 01:15"
     },
     "Драгоманова, 42А": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "00:08 23.12.2026",
-      "end_date": "03:38 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -40,11 +40,11 @@
       "graph_updated": "23.12.2026 01:15"
     },
     "Урлівська, 36": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "00:08 23.12.2026",
-      "end_date": "03:38 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
@@ -54,24 +54,25 @@
       "graph_updated": "23.12.2026 01:15"
     },
     "Петра Григоренка, 21": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "23:09 22.12.2026",
-      "end_date": "02:00 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV48.1"
+        "GPV48.1",
+        "GPV1.1"
       ],
       "next_outage": null,
       "graph_updated": "23.12.2026 01:15"
     },
     "Петра Григоренка, 22/20": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "00:08 23.12.2026",
-      "end_date": "03:38 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV46.1",
@@ -81,11 +82,11 @@
       "graph_updated": "23.12.2026 01:15"
     },
     "Анни Ахматової, 14Б": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "00:08 23.12.2026",
-      "end_date": "03:38 23.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
