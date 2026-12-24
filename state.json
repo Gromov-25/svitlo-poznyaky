@@ -5,7 +5,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:16 23.12.2026",
-      "end_date": "02:16 24.12.2026",
+      "end_date": "06:16 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -18,7 +18,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:18 23.12.2026",
-      "end_date": "02:16 24.12.2026",
+      "end_date": "06:16 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
@@ -32,7 +32,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:18 23.12.2026",
-      "end_date": "02:16 24.12.2026",
+      "end_date": "06:16 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
@@ -46,7 +46,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:09 23.12.2026",
-      "end_date": "02:09 24.12.2026",
+      "end_date": "06:09 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
@@ -60,7 +60,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:16 23.12.2026",
-      "end_date": "02:16 24.12.2026",
+      "end_date": "06:16 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -73,7 +73,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:09 23.12.2026",
-      "end_date": "02:09 24.12.2026",
+      "end_date": "06:09 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV46.1",
@@ -87,7 +87,7 @@
       "reason": "Аварійні ремонтні роботи",
       "outage_type": "2",
       "start_date": "06:17 23.12.2026",
-      "end_date": "02:00 24.12.2026",
+      "end_date": "06:00 24.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
