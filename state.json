@@ -80,11 +80,11 @@
       "graph_updated": "24.12.2026 21:10"
     },
     "Анни Ахматової, 14Б": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "19:49 24.12.2026",
-      "end_date": "06:30 25.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV47.1"
