@@ -40,13 +40,14 @@
       "graph_updated": "25.12.2026 21:57"
     },
     "Урлівська, 36": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "22:57 25.12.2026",
-      "end_date": "02:30 26.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
+        "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
@@ -67,14 +68,15 @@
       "graph_updated": "25.12.2026 21:57"
     },
     "Петра Григоренка, 22/20": {
-      "outage": true,
-      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-      "outage_type": "2",
-      "start_date": "22:57 25.12.2026",
-      "end_date": "02:30 26.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
-        "GPV46.1"
+        "GPV46.1",
+        "GPV1.1"
       ],
       "next_outage": null,
       "graph_updated": "25.12.2026 21:57"
