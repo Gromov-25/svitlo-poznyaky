@@ -40,11 +40,11 @@
       "graph_updated": "25.12.2026 21:57"
     },
     "Урлівська, 36": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Аварійні ремонтні роботи",
+      "outage_type": "2",
+      "start_date": "18:07 26.12.2026",
+      "end_date": "22:06 26.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
@@ -68,11 +68,11 @@
       "graph_updated": "25.12.2026 21:57"
     },
     "Петра Григоренка, 22/20": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Аварійні ремонтні роботи",
+      "outage_type": "2",
+      "start_date": "18:07 26.12.2026",
+      "end_date": "22:06 26.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV46.1",
