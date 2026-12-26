@@ -11,7 +11,7 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Драгоманова, 42": {
       "outage": false,
@@ -24,7 +24,7 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Драгоманова, 42А": {
       "outage": false,
@@ -37,21 +37,21 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Урлівська, 36": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "18:07 26.12.2026",
-      "end_date": "22:06 26.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Петра Григоренка, 21": {
       "outage": false,
@@ -65,21 +65,21 @@
         "GPV48.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Петра Григоренка, 22/20": {
-      "outage": true,
-      "reason": "Аварійні ремонтні роботи",
-      "outage_type": "2",
-      "start_date": "18:07 26.12.2026",
-      "end_date": "22:06 26.12.2026",
+      "outage": false,
+      "reason": "",
+      "outage_type": "",
+      "start_date": "",
+      "end_date": "",
       "has_schedule": true,
       "groups": [
         "GPV46.1",
         "GPV1.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     },
     "Анни Ахматової, 14Б": {
       "outage": false,
@@ -92,7 +92,7 @@
         "GPV47.1"
       ],
       "next_outage": null,
-      "graph_updated": "25.12.2026 21:57"
+      "graph_updated": "26.12.2026 22:01"
     }
   }
 }
