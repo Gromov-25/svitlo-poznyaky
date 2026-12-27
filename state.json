@@ -4,8 +4,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:22 27.12.2026",
-      "end_date": "13:30 27.12.2026",
+      "start_date": "18:05 27.12.2026",
+      "end_date": "22:30 27.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -17,8 +17,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:22 27.12.2026",
-      "end_date": "13:30 27.12.2026",
+      "start_date": "18:05 27.12.2026",
+      "end_date": "22:30 27.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -30,8 +30,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:22 27.12.2026",
-      "end_date": "13:30 27.12.2026",
+      "start_date": "18:05 27.12.2026",
+      "end_date": "22:30 27.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -40,14 +40,13 @@
       "graph_updated": "26.12.2026 22:01"
     },
     "Урлівська, 36": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "14:36 27.12.2026",
+      "end_date": "21:30 27.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV1.1",
         "GPV46.1"
       ],
       "next_outage": null,
@@ -57,8 +56,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:22 27.12.2026",
-      "end_date": "13:30 27.12.2026",
+      "start_date": "18:05 27.12.2026",
+      "end_date": "22:30 27.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV48.1"
@@ -67,15 +66,14 @@
       "graph_updated": "26.12.2026 22:01"
     },
     "Петра Григоренка, 22/20": {
-      "outage": false,
-      "reason": "",
-      "outage_type": "",
-      "start_date": "",
-      "end_date": "",
+      "outage": true,
+      "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
+      "outage_type": "2",
+      "start_date": "14:36 27.12.2026",
+      "end_date": "21:30 27.12.2026",
       "has_schedule": true,
       "groups": [
-        "GPV46.1",
-        "GPV1.1"
+        "GPV46.1"
       ],
       "next_outage": null,
       "graph_updated": "26.12.2026 22:01"
@@ -84,8 +82,8 @@
       "outage": true,
       "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
       "outage_type": "2",
-      "start_date": "08:21 27.12.2026",
-      "end_date": "12:30 27.12.2026",
+      "start_date": "16:07 27.12.2026",
+      "end_date": "22:00 27.12.2026",
       "has_schedule": true,
       "groups": [
         "GPV47.1"
